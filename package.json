@@ -1,6 +1,7 @@
 {
   "name": "restaurant-app",
   "version": "0.1.0",
+  "homepage": ".",
   "private": true,
   "dependencies": {
     "leaflet": "^1.9.4",
